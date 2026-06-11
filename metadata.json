@@ -1,0 +1,6 @@
+{
+  "name": "Image Size Converter",
+  "description": "Resize high-resolution images, adjust quality, convert formats (PNG, JPEG, WebP, GIF), crop, add watermarks, and export in batches. Includes secondary premium mode features for advanced users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
